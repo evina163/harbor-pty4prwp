@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: harbor-pty4prwp
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /
+    envVars:
+      - key: APP_UUID
+        sync: false
+      - key: FEED_TOKEN
+        sync: false
+      - key: FEED_COUNTRIES
+        value: JP,KR,US,CA,VN,TH,MX,AR,AE,HU,UA,RU
+      - key: FIRST_REFRESH_DELAY
+        value: "5"
